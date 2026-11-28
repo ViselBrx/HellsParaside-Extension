@@ -27,6 +27,28 @@ All four themes are dark. Each one has its own backgrounds, accents, selections,
 
 ---
 
+## Theme previews
+
+These screenshots show each theme with JavaScript code and the VS Code interface.
+
+### Gabimaru
+
+![Gabimaru theme with JavaScript code](./Assets/screens/gabimaru-theme.png)
+
+### Sagiri
+
+![Sagiri theme with JavaScript code](./Assets/screens/sagiri-theme.png)
+
+### Yuzuriha
+
+![Yuzuriha theme with JavaScript code](./Assets/screens/yuzuriha-theme.png)
+
+### Tao Fa
+
+![Tao Fa theme with JavaScript code](./Assets/screens/taofa-theme.png)
+
+---
+
 ## Quick start
 
 1. Open this repository in Visual Studio Code.
