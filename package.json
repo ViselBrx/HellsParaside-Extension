@@ -1,0 +1,67 @@
+{
+  "name": "hells-paraside-theme",
+  "displayName": "Hells Paraside Theme",
+  "description": "Four VS Code color themes and matching product icons inspired by Hell's Paradise: Jigokuraku — Gabimaru, Sagiri, Yuzuriha, and Tao Fa.",
+  "version": "0.5.0",
+  "publisher": "hellsparadise",
+  "license": "MPL-2.0",
+  "icon": "./Assets/gabimaruicon.png",
+  "galleryBanner": {
+    "color": "#171717",
+    "theme": "light"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ViselBrx/HellsParaside-Extension.git"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Themes"],
+  "keywords": [
+    "Hells Paraside Theme",
+    "Hells Paraside",
+    "Hell's Paradise",
+    "Hells Paradise",
+    "Hell's Paradise: Jigokuraku",
+    "Jigokuraku",
+    "地獄楽",
+    "Jigokuraku anime",
+    "Jigokuraku manga",
+    "anime",
+    "anime theme",
+    "manga",
+    "manga theme",
+    "VS Code theme",
+    "icon theme",
+    "color theme",
+    "product icon theme",
+    "Gabimaru",
+    "Gabimaru the Hollow",
+    "Sagiri",
+    "Yamada Asaemon Sagiri",
+    "Yuzuriha",
+    "Tao Fa",
+    "TaoFa",
+    "dark theme",
+    "monochrome theme",
+    "purple theme",
+    "pink theme",
+    "red theme"
+  ],
+  "contributes": {
+    "themes": [
+      { "label": "Hell's Paradise — Gabimaru", "uiTheme": "vs-dark", "path": "./themes/gabimaru-color-theme.json" },
+      { "label": "Hell's Paradise — Sagiri", "uiTheme": "vs-dark", "path": "./themes/sagiri-color-theme.json" },
+      { "label": "Hell's Paradise — Yuzuriha", "uiTheme": "vs-dark", "path": "./themes/yuzuriha-color-theme.json" },
+      { "label": "Hell's Paradise — Tao Fa", "uiTheme": "vs-dark", "path": "./themes/tao-fa-color-theme.json" }
+    ],
+    "productIconThemes": [
+      {
+        "id": "hells-paraside-product-icons",
+        "label": "Hells Paraside Product Icons",
+        "path": "./product-icons/hells-paraside-product-icon-theme.json"
+      }
+    ]
+  }
+}

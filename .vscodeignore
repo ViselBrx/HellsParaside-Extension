@@ -1,0 +1,4 @@
+.git/**
+.vscode/**
+product-icons/*.svg
+*.vsix

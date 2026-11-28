@@ -1,0 +1,33 @@
+{
+  "fonts": [
+    {
+      "id": "hells-paradise-icons",
+      "src": [
+        {
+          "path": "./hells-paradise-icons.woff",
+          "format": "woff"
+        }
+      ],
+      "weight": "normal",
+      "style": "normal"
+    }
+  ],
+  "iconDefinitions": {
+    "explorer-view-icon": { "fontCharacter": "\\E001" },
+    "files": { "fontCharacter": "\\E001" },
+    "search-view-icon": { "fontCharacter": "\\E002" },
+    "search": { "fontCharacter": "\\E002" },
+    "source-control-view-icon": { "fontCharacter": "\\E003" },
+    "source-control": { "fontCharacter": "\\E003" },
+    "run-view-icon": { "fontCharacter": "\\E004" },
+    "debug-alt": { "fontCharacter": "\\E004" },
+    "extensions-view-icon": { "fontCharacter": "\\E005" },
+    "extensions": { "fontCharacter": "\\E005" },
+    "test-view-icon": { "fontCharacter": "\\E006" },
+    "beaker": { "fontCharacter": "\\E006" },
+    "accounts-view-bar-icon": { "fontCharacter": "\\E007" },
+    "account": { "fontCharacter": "\\E007" },
+    "settings-view-bar-icon": { "fontCharacter": "\\E008" },
+    "settings-gear": { "fontCharacter": "\\E008" }
+  }
+}
